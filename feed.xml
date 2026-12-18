@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Naz&#x27;s Motion Replay</title>
+  <subtitle>Projects, dev craft, N20Studio, and occasional rants.</subtitle>
+  <link href="https://nazlearn2code.github.io/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://nazlearn2code.github.io/" rel="alternate" type="text/html"/>
+  <id>https://nazlearn2code.github.io/</id>
+  <updated>2026-12-18T00:00:00Z</updated>
+  <author>
+    <name>Na-ark Rojanasuvan (Naz)</name>
+    <email>n.rojanasuvan@gmail.com</email>
+  </author>
+  <entry>
+    <title>Fear</title>
+    <link href="https://nazlearn2code.github.io/posts/2026-12-18-fear/" rel="alternate"/>
+    <id>https://nazlearn2code.github.io/posts/2026-12-18-fear/</id>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <category term="N20Studio"/>
+    <summary>I have all these tools, and I have an idea to make it mine.</summary>
+    <content type="html">&lt;p&gt;&lt;img class=&quot;pixel-art&quot; src=&quot;/assets/posts/fear-hooded-figure.png&quot; alt=&quot;A hooded figure with glowing red eyes lies on a couch, lost in thought&quot;/&gt;&lt;/p&gt;
+
+&lt;p&gt;Fear. I gotta admit, man, seeing a lot of people out there doing their own thing, making their own AI-generated games, scares me. The people who actually have good ideas, that is. I&amp;#x27;m not particularly afraid of people who are generating AI slop games.&lt;/p&gt;
+
+&lt;p&gt;Fear. I think in this case, fear is a good thing to have. Fear of making an AI slop game. I think making it traditionally would be impossible for me, or it would take a lot of time. It sounds like an excuse, but I&amp;#x27;m not running away from it. Yes, it might be an excuse.&lt;/p&gt;
+
+&lt;p&gt;Nonetheless, I have all these tools, and I have an idea to make it mine. So I&amp;#x27;m gonna do it. I&amp;#x27;m sure that&amp;#x27;s the same mentality other people have. I just have to make it the best I can. Polish it as much as I can.&lt;/p&gt;
+
+&lt;p&gt;It will be made by AI. I&amp;#x27;m not gonna deny that. But I want it to have my DNA. I think at the end of it, it&amp;#x27;s not just about games. It&amp;#x27;s about work as well. We have to put a human touch into it. Otherwise, what would be the point of our existence?&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>After the Prototype</title>
+    <link href="https://nazlearn2code.github.io/posts/2026-12-17-after-the-prototype/" rel="alternate"/>
+    <id>https://nazlearn2code.github.io/posts/2026-12-17-after-the-prototype/</id>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <category term="N20Studio"/>
+    <summary>I built a prototype. It took me a lot longer to find a look and feel I liked.</summary>
+    <content type="html">&lt;p&gt;&lt;img class=&quot;pixel-art&quot; src=&quot;/assets/posts/after-the-prototype-dev-boxer.png&quot; alt=&quot;First-person pixel-art hands typing on a mechanical keyboard in front of a monitor where a boxer punches a glowing wireframe cube&quot;/&gt;&lt;/p&gt;
+
+&lt;p&gt;I had an idea for a game and built a prototype. It took me a lot longer to figure out how I wanted it to look and feel. That&amp;#x27;s been one of the bigger lessons of the past couple of months: a working prototype doesn&amp;#x27;t settle what kind of game you want to make.&lt;/p&gt;
+
+&lt;p&gt;Fun comes first. Then I want to know if someone can look at the game and think, &amp;quot;Hey, I want to play that.&amp;quot;&lt;/p&gt;
+
+&lt;p&gt;When you start with something people can already play, there&amp;#x27;s another question: why would they play mine? I started pulling in more of what I like about games and a little of what I grew up with in Thailand.&lt;/p&gt;
+
+&lt;p&gt;I don&amp;#x27;t know yet if it&amp;#x27;ll pay off. We&amp;#x27;ll see.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Workbench Index: Active Builds and Side Tools</title>
+    <link href="https://nazlearn2code.github.io/posts/2026-12-16-workbench-index/" rel="alternate"/>
+    <id>https://nazlearn2code.github.io/posts/2026-12-16-workbench-index/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Projects"/>
+    <summary>A living index of the public projects I build and maintain—AI media workflows, Android utilities, handheld tinkering, and N20Studio.</summary>
+    <content type="html">&lt;p&gt;Everything I build follows two constraints: modest hardware/tooling cost and 3–5 hours a day outside my day job. If a tool cannot run cheaply and stay maintainable by one person directing AI agents, it does not survive here.&lt;/p&gt;
+
+&lt;div class=&quot;nmr-grid&quot;&gt;
+  &lt;div class=&quot;nmr-tile&quot;&gt;
+    &lt;div class=&quot;nmr-tile-tag&quot;&gt;AI &amp;amp; Media&lt;/div&gt;
+    &lt;h3&gt;Local-First AI Media Stack&lt;/h3&gt;
+    &lt;p&gt;Modular workflows for drafting, graphics generation, translation, and editorial research—designed around accessible models rather than expensive APIs.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;nmr-tile&quot;&gt;
+    &lt;div class=&quot;nmr-tile-tag&quot;&gt;Android App&lt;/div&gt;
+    &lt;h3&gt;GymShelf&lt;/h3&gt;
+    &lt;p&gt;A clean link-shelf app for saving and tagging workout videos from YouTube and TikTok without turning into a bloated fitness platform.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;nmr-tile&quot;&gt;
+    &lt;div class=&quot;nmr-tile-tag&quot;&gt;Android App&lt;/div&gt;
+    &lt;h3&gt;Thai Mortgage Calculator&lt;/h3&gt;
+    &lt;p&gt;A straightforward home-loan and refinancing calculator tailored to Thai banking norms, built and shipped into Google Play closed testing.&lt;/p&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;nmr-tile&quot;&gt;
+    &lt;div class=&quot;nmr-tile-tag&quot;&gt;Hardware &amp;amp; Linux&lt;/div&gt;
+    &lt;h3&gt;Handheld &amp;amp; Retro Recomp Lab&lt;/h3&gt;
+    &lt;p&gt;Linux desktop and Android handheld tuning—rooting, controller fixes, native recomp builds, and getting fighting games running at locked frame rates.&lt;/p&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;h2&gt;How I Work&lt;/h2&gt;
+
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Plan first, build small:&lt;/strong&gt; lock decisions and domain terms before writing code so cheap models do not drift.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Verify by running:&lt;/strong&gt; reading generated code is not verification—every tool gets tested live before it counts.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Public byproducts only:&lt;/strong&gt; build notes land here as natural output from real work, never as filler content.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;More focused build logs for each lane will land under the &lt;strong&gt;Projects&lt;/strong&gt; channel as milestones ship.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>N20Studio: Signal Quiet, Palette Locked</title>
+    <link href="https://nazlearn2code.github.io/posts/2026-12-16-n20studio-signal-quiet/" rel="alternate"/>
+    <id>https://nazlearn2code.github.io/posts/2026-12-16-n20studio-signal-quiet/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="N20Studio"/>
+    <summary>Introducing N20Studio—my solo indie pixel-art game label. Craft notes and mood live here; game specifics stay in the blackbox until launch week.</summary>
+    <content type="html">&lt;p&gt;&lt;strong&gt;N20Studio&lt;/strong&gt; is the indie label for my game development work.&lt;/p&gt;
+
+&lt;p&gt;One game is actively in pre-production right now, built solo in Godot with a minimalist pixel-art direction. If you are looking for a title, gameplay breakdown, or story reveal, you will not find it here yet.&lt;/p&gt;
+
+&lt;h2&gt;The Blackbox Rule&lt;/h2&gt;
+
+&lt;p&gt;I keep unannounced game concepts sealed until the project is actually close to shipping. Specifically, this channel follows a simple rule:&lt;/p&gt;
+
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;What you will see:&lt;/strong&gt; palette discipline, pixel-art craft lessons, tooling notes, shader experiments, and honest progress updates.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;What stays locked:&lt;/strong&gt; titles, core gameplay hooks, character rosters, and worldbuilding.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;When the first title is roughly &lt;strong&gt;one week out from Steam launch&lt;/strong&gt;, the full announcement will drop right here on this hub. That day is still a long way off—there is a lot of real building to do first.&lt;/p&gt;
+
+&lt;h2&gt;Visual Law: AAP-64&lt;/h2&gt;
+
+&lt;p&gt;Both this site and the N20Studio lane share the &lt;strong&gt;AAP-64&lt;/strong&gt; palette (64 colors, crisp pixel edges, zero muddy gradients). Locking a fixed palette early removes hours of guesswork and forces every screen to earn its contrast honestly.&lt;/p&gt;
+
+&lt;p&gt;Signal stays quiet for now. Back to the workbench.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Motion Replay (2011–2026): From Animation Reels to AI Tools and Indie Games</title>
+    <link href="https://nazlearn2code.github.io/posts/2026-12-16-motion-replay-journey/" rel="alternate"/>
+    <id>https://nazlearn2code.github.io/posts/2026-12-16-motion-replay-journey/</id>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <category term="Journey"/>
+    <summary>Consolidating fifteen years of scattered posts—Fine Arts, animation, motion graphics, AI art experiments, broadcast news, and the pivot to building software and indie games.</summary>
+    <content type="html">&lt;p&gt;This blog started in November 2011 as a place to drop demo reels and prove I could make things move on screen. Over the years it collected eleven scattered posts—old animation reels, logo tests, AI art experiments, and a short-lived freelance offer—before going quiet.&lt;/p&gt;
+
+&lt;p&gt;Instead of leaving a graveyard of broken embeds and old side quests, I consolidated that whole stretch into one record. Here is how the path actually went.&lt;/p&gt;
+
+&lt;h2&gt;2011–2013: Fine Arts, 3D Animation, and Motion Graphics&lt;/h2&gt;
+
+&lt;p&gt;The earliest posts here were pure visual craft:&lt;/p&gt;
+
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;College of Fine Arts final project (&lt;em&gt;The Reason to Fight&lt;/em&gt;):&lt;/strong&gt; a short piece about a soldier heading into battle who lost sight of why he was fighting.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;2010 SIPA animation grant entry (&lt;em&gt;Be nice and don&amp;#x27;t be a pirate&lt;/em&gt;):&lt;/strong&gt; I did not win, for obvious reasons, but it taught a lesson that still holds—spend real time on reference before touching the tool. That project also marked my switch from Maya and Mudbox toward 3ds Max and ZBrush.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Character animation at VIRUS Interactive Co. Ltd. (&lt;em&gt;Killed In Action&lt;/em&gt; PV):&lt;/strong&gt; I did not sculpt the models or cut the trailer, but I handled most of the character animation. Watching game assets come alive stuck with me.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;After Effects logo experiments:&lt;/strong&gt; late-night runs through Video Copilot tutorials, testing motion design and typography.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;p&gt;That chapter gave me an eye for pacing, framing, and visual readability—skills that never really expired even when the tools changed.&lt;/p&gt;
+
+&lt;h2&gt;2023: Returning to Visual Experiments&lt;/h2&gt;
+
+&lt;p&gt;A decade later, after moving into broadcast news production, I came back here to poke at early generative art—logo drafts for future handles, dark cosmic horror studies, space scenes, and clipart tests. Most of the logo drafts missed the mark (&amp;quot;top heavy, pass; unreadable text; not there yet&amp;quot;), which was useful in its own way. I also briefly put up a Thai–English translation offer before realizing hourly gig work was not the direction I wanted.&lt;/p&gt;
+
+&lt;h2&gt;2025–2026: The Producer Who Builds Machines&lt;/h2&gt;
+
+&lt;p&gt;Somewhere along the way, working as a TV news producer in Thailand collided with modern AI coding tools. I had no formal programming background, and I did not have a budget for expensive frontier subscriptions. So I learned to direct AI agents with strict rules, cheap models, and small daily build windows.&lt;/p&gt;
+
+&lt;p&gt;That loop actually shipped things:&lt;/p&gt;
+
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Local-first AI media workflows&lt;/strong&gt; that handle real editorial, graphics, and production tasks.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Small Android apps&lt;/strong&gt; (&lt;em&gt;GymShelf&lt;/em&gt; and &lt;em&gt;Thai Mortgage Calculator&lt;/em&gt;) built to solve concrete everyday problems.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Handheld and retro recomp tinkering&lt;/strong&gt;—fixing launchers, building cores, and getting fighting games and classics running properly on portable hardware.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;N20Studio&lt;/strong&gt;—circling all the way back to where 2012 left off, this time building my own minimalist pixel-art game from the ground up.&lt;/li&gt;&lt;/ul&gt;
+
+&lt;h2&gt;Why Rebuild This Blog Now&lt;/h2&gt;
+
+&lt;p&gt;I do not expect a crowd here, and that is fine. This hub is a playground and a public notebook: a clean place to log working projects, share occasional rants, and—much further down the road—host the soft launch when my first N20Studio title is finally ready for Steam.&lt;/p&gt;
+
+&lt;p&gt;Old posts are retired. Signal is back online.&lt;/p&gt;</content>
+  </entry>
+</feed>
